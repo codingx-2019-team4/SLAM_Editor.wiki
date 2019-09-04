@@ -40,4 +40,8 @@ make -j4
 ./SLAM_Editor
 ```
 
+## RUN
+
+
+
 
